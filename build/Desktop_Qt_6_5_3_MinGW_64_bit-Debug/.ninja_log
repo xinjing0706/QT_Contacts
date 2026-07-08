@@ -1,0 +1,10 @@
+# ninja log v6
+3	373	8052231813765475	untitled3_autogen/timestamp	6245f859dcd67de5
+3	373	8052231813765475	untitled3_autogen/mocs_compilation.cpp	6245f859dcd67de5
+3	373	8052231813765475	D:/xiangmu/qT/untitled3/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/untitled3_autogen/timestamp	6245f859dcd67de5
+3	373	8052231813765475	D:/xiangmu/qT/untitled3/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug/untitled3_autogen/mocs_compilation.cpp	6245f859dcd67de5
+382	1583	8052231814275653	CMakeFiles/untitled3.dir/contactdialog.cpp.obj	98f51907c6d96f63
+378	1653	8052231814234214	CMakeFiles/untitled3.dir/main.cpp.obj	c0c61bfd5b518dc0
+375	1684	8052231814211301	CMakeFiles/untitled3.dir/untitled3_autogen/mocs_compilation.cpp.obj	edd1b85e93567dad
+379	1983	8052231814254214	CMakeFiles/untitled3.dir/mainwindow.cpp.obj	2e97c3bb7d26e790
+1984	2154	8052231830293584	untitled3.exe	ed63e549370bf1f
